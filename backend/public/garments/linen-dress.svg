@@ -1,0 +1,7 @@
+<svg width="512" height="640" viewBox="0 0 512 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="640" rx="36" fill="#F5E6D6"/>
+  <rect x="64" y="40" width="384" height="560" rx="28" fill="#FFF9F0"/>
+  <path d="M198 122C214 96 231 82 256 82C281 82 298 96 314 122L360 176L322 210L308 176L292 214L332 520H180L220 214L204 176L190 210L152 176L198 122Z" fill="#C97F58"/>
+  <path d="M220 214L256 242L292 214L332 520H180L220 214Z" fill="#D99774"/>
+  <text x="256" y="580" text-anchor="middle" fill="#7E452D" font-size="28" font-family="Arial, sans-serif">LINEN DRESS</text>
+</svg>

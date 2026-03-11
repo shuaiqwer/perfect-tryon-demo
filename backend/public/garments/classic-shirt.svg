@@ -1,0 +1,8 @@
+<svg width="512" height="640" viewBox="0 0 512 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="640" rx="36" fill="#F2E7CE"/>
+  <rect x="64" y="40" width="384" height="560" rx="28" fill="#FFFCF4"/>
+  <path d="M192 136L232 96H280L320 136L364 188L328 222L300 194L286 520H226L212 194L184 222L148 188L192 136Z" fill="#F3F4F6" stroke="#C8CDD5" stroke-width="8"/>
+  <path d="M232 96L256 136L280 96" stroke="#C8CDD5" stroke-width="8" stroke-linecap="round"/>
+  <rect x="248" y="176" width="16" height="190" rx="8" fill="#D1D5DB"/>
+  <text x="256" y="580" text-anchor="middle" fill="#7C828C" font-size="28" font-family="Arial, sans-serif">CLASSIC SHIRT</text>
+</svg>

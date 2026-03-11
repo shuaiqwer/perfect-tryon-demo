@@ -1,0 +1,109 @@
+﻿{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "系统导航"
+      }
+    },
+    {
+      "path": "pages/clothes/clothes",
+      "style": {
+        "navigationBarTitleText": "服装试穿"
+      }
+    },
+    {
+      "path": "pages/makeup/makeup",
+      "style": {
+        "navigationBarTitleText": "虚拟试妆"
+      }
+    },
+    {
+      "path": "pages/pairing/pairing",
+      "style": {
+        "navigationBarTitleText": "虚拟试搭"
+      }
+    },
+    {
+      "path": "pages/nail/nail",
+      "style": {
+        "navigationBarTitleText": "指甲试色"
+      }
+    },
+    {
+      "path": "pages/hair_color/hair_color",
+      "style": {
+        "navigationBarTitleText": "发色更改"
+      }
+    },
+    {
+      "path": "pages/hairstyle/hairstyle",
+      "style": {
+        "navigationBarTitleText": "发型更改"
+      }
+    },
+    {
+      "path": "pages/bag/bag",
+      "style": {
+        "navigationBarTitleText": "包款式试戴"
+      }
+    },
+    {
+      "path": "pages/hat/hat",
+      "style": {
+        "navigationBarTitleText": "帽子试戴"
+      }
+    },
+    {
+      "path": "pages/scarf/scarf",
+      "style": {
+        "navigationBarTitleText": "围巾试戴"
+      }
+    },
+    {
+      "path": "pages/shoes/shoes",
+      "style": {
+        "navigationBarTitleText": "鞋款试穿"
+      }
+    },
+    {
+      "path": "pages/ring/ring",
+      "style": {
+        "navigationBarTitleText": "戒指试戴"
+      }
+    },
+    {
+      "path": "pages/bracelet/bracelet",
+      "style": {
+        "navigationBarTitleText": "手环试戴"
+      }
+    },
+    {
+      "path": "pages/watch/watch",
+      "style": {
+        "navigationBarTitleText": "手表试戴"
+      }
+    },
+    {
+      "path": "pages/earring/earring",
+      "style": {
+        "navigationBarTitleText": "耳环试戴"
+      }
+    },
+    {
+      "path": "pages/necklace/necklace",
+      "style": {
+        "navigationBarTitleText": "项链试戴"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "虚拟服务系统",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F8F9FA"
+  },
+  "easycom": {
+    "autoscan": true
+  }
+}

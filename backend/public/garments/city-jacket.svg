@@ -1,0 +1,9 @@
+<svg width="512" height="640" viewBox="0 0 512 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="640" rx="36" fill="#DBE8F6"/>
+  <rect x="64" y="40" width="384" height="560" rx="28" fill="#F7FBFF"/>
+  <path d="M176 152L224 104H288L336 152L374 214L332 238L308 196L292 530H220L204 196L180 238L138 214L176 152Z" fill="#3B5E7D"/>
+  <path d="M224 104H288V530H220L224 104Z" fill="#4F7597"/>
+  <rect x="234" y="188" width="12" height="188" rx="6" fill="#D7E4F1"/>
+  <rect x="266" y="188" width="12" height="188" rx="6" fill="#D7E4F1"/>
+  <text x="256" y="580" text-anchor="middle" fill="#2B4761" font-size="28" font-family="Arial, sans-serif">CITY JACKET</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="512" height="640" viewBox="0 0 512 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="640" rx="36" fill="#DDF2E5"/>
+  <rect x="64" y="40" width="384" height="560" rx="28" fill="#F8FFF9"/>
+  <path d="M204 124C220 102 236 92 256 92C276 92 292 102 308 124L360 176L330 214L304 188L292 520H220L208 188L182 214L152 176L204 124Z" fill="#2E8B57"/>
+  <path d="M200 330H312V370H200V330Z" fill="#7BD1A0"/>
+  <path d="M222 370H290L310 520H202L222 370Z" fill="#48A774"/>
+  <text x="256" y="580" text-anchor="middle" fill="#216743" font-size="28" font-family="Arial, sans-serif">SPORT SET</text>
+</svg>
